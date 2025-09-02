@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกม XO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>เกม XO</h1>
+  <div class="scoreboard">
+    <span>X: <span id="scoreX">0</span></span>
+    <span>O: <span id="scoreO">0</span></span>
+    <span>รอบ: <span id="round">1</span> / 5</span>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <div class="status" id="status">เริ่มเกม! X เล่นก่อน</div>
+  <button id="resetBtn">รีเซ็ตเกม</button>
+
+  <audio id="clickSound" src="click.mp3"></audio>
+  <audio id="winSound" src="win.mp3"></audio>
+  <audio id="drawSound" src="draw.mp3"></audio> 
+
+  <footer>
+    <p>© เกม XO by สมาร์ท</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
